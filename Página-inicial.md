@@ -1,1 +1,0 @@
-Bem vindo à Wiki do ambiente virtual de aprendizagem Cobracoral.
